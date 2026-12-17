@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Reservations | Campus Library</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container navbar">
+            <a href="index.html" class="logo">📚 Campus Library</a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false">☰</button>
+
+            <nav class="nav-links" id="nav-links">
+                <a href="index.html">Catalogue</a>
+                <a href="reservations.html" class="active">My Reservations</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container page-content">
+
+        <p class="eyebrow">YOUR LIBRARY ACTIVITY</p>
+        <h1>My Reservations</h1>
+
+        <p>View or cancel your reserved books below.</p>
+
+        <div id="reservation-list" class="reservation-list">
+            Loading reservations...
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Campus Library | ICB 3215 Group 2</p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Campus Library | Book Catalogue</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container navbar">
+
+            <a href="index.html" class="logo">
+                <span>📚</span> Campus Library
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <nav class="nav-links" id="nav-links">
+                <a href="index.html" class="active">Catalogue</a>
+                <a href="reservations.html">My Reservations</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="container">
+
+                <p class="eyebrow">UNIVERSITY LIBRARY SYSTEM</p>
+
+                <h1>Discover Your Next Great Book</h1>
+
+                <p>
+                    Search, explore and reserve books from
+                    our university library catalogue.
+                </p>
+
+                <a href="#catalogue" class="btn">
+                    Explore Books
+                </a>
+
+            </div>
+        </section>
+
+        <section class="catalogue-section container" id="catalogue">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">OUR COLLECTION</p>
+                    <h2>Book Catalogue</h2>
+                    <p>Find books by title, author or category.</p>
+                </div>
+
+                <p id="book-count">Loading books...</p>
+            </div>
+
+            <div class="search-controls">
+
+                <input
+                    type="search"
+                    id="search-input"
+                    placeholder="Search by title or author..."
+                >
+
+                <select id="category-filter">
+                    <option value="all">All Categories</option>
+                </select>
+
+            </div>
+
+            <div id="book-list" class="book-grid">
+                <p>Loading library books...</p>
+            </div>
+
+        </section>
+
+        <section class="reservation-section" id="reservation-section">
+
+            <div class="container">
+
+                <h2>Reserve a Book</h2>
+
+                <p id="selected-book">
+                    Select a book from the catalogue first.
+                </p>
+
+                <form id="reservation-form">
+
+                    <input type="hidden" id="book-id">
+
+                    <div class="form-group">
+                        <label for="student-name">Full Name</label>
+                        <input type="text" id="student-name"
+                            required minlength="3">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="student-email">Email Address</label>
+                        <input type="email" id="student-email"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="student-reg">Registration Number</label>
+                        <input type="text" id="student-reg"
+                            required minlength="3">
+                    </div>
+
+                    <button type="submit" class="btn">
+                        Confirm Reservation
+                    </button>
+
+                    <p id="form-message" role="status"></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Campus Library | ICB 3215 Group 2</p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Campus Library</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container navbar">
+            <a href="index.html" class="logo">📚 Campus Library</a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false">☰</button>
+
+            <nav class="nav-links" id="nav-links">
+                <a href="index.html">Catalogue</a>
+                <a href="reservations.html">My Reservations</a>
+                <a href="about.html">About</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container page-content">
+
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h1>Contact the Library</h1>
+
+        <p>Send us a message using the form below.</p>
+
+        <form id="contact-form" class="contact-form">
+
+            <div class="form-group">
+                <label for="contact-name">Full Name</label>
+                <input type="text" id="contact-name"
+                    required minlength="3">
+            </div>
+
+            <div class="form-group">
+                <label for="contact-email">Email Address</label>
+                <input type="email" id="contact-email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message"
+                    rows="5" required minlength="10"></textarea>
+            </div>
+
+            <button class="btn" type="submit">Submit Message</button>
+
+            <p id="contact-feedback" role="status"></p>
+
+        </form>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Campus Library | ICB 3215 Group 2</p>
+        </div>
+    </footer>
+
+</body>
+</html>

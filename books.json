@@ -1,0 +1,93 @@
+
+[
+  {
+    "id": 1,
+    "title": "Computer Networking: A Top-Down Approach",
+    "author": "James Kurose and Keith Ross",
+    "category": "Networking",
+    "year": 2021,
+    "isbn": "9780136681557",
+    "description": "An introduction to modern computer networking."
+  },
+  {
+    "id": 2,
+    "title": "The Web Application Hacker's Handbook",
+    "author": "Dafydd Stuttard and Marcus Pinto",
+    "category": "Cybersecurity",
+    "year": 2011,
+    "isbn": "9781118026472",
+    "description": "A guide to web application security testing."
+  },
+  {
+    "id": 3,
+    "title": "Python Crash Course",
+    "author": "Eric Matthes",
+    "category": "Programming",
+    "year": 2023,
+    "isbn": "9781718502703",
+    "description": "A hands-on introduction to Python."
+  },
+  {
+    "id": 4,
+    "title": "Computer Security: Principles and Practice",
+    "author": "William Stallings and Lawrie Brown",
+    "category": "Cybersecurity",
+    "year": 2018,
+    "isbn": "9780134794105",
+    "description": "Information security principles and practices."
+  },
+  {
+    "id": 5,
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "category": "Programming",
+    "year": 2008,
+    "isbn": "9780132350884",
+    "description": "A guide to writing maintainable software."
+  },
+  {
+    "id": 6,
+    "title": "Database System Concepts",
+    "author": "Abraham Silberschatz and others",
+    "category": "Database",
+    "year": 2019,
+    "isbn": "9780078022159",
+    "description": "An introduction to database management systems."
+  },
+  {
+    "id": 7,
+    "title": "Digital Forensics and Incident Response",
+    "author": "Gerard Johansen",
+    "category": "Digital Forensics",
+    "year": 2020,
+    "isbn": "9781839214420",
+    "description": "An introduction to digital investigations."
+  },
+  {
+    "id": 8,
+    "title": "Introduction to Algorithms",
+    "author": "Thomas H. Cormen and others",
+    "category": "Programming",
+    "year": 2022,
+    "isbn": "9780262046305",
+    "description": "A comprehensive guide to algorithms."
+  },
+  {
+    "id": 9,
+    "title": "Computer Networks",
+    "author": "Andrew S. Tanenbaum and David Wetherall",
+    "category": "Networking",
+    "year": 2021,
+    "isbn": "9780137523214",
+    "description": "Fundamentals of computer network design."
+  },
+  {
+    "id": 10,
+    "title": "Database Design for Mere Mortals",
+    "author": "Michael J. Hernandez",
+    "category": "Database",
+    "year": 2020,
+    "isbn": "9780136788041",
+    "description": "Practical relational database design."
+  }
+]
